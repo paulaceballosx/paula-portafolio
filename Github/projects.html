@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Paula Portafolio, portafolio de diseño gráfico.">
+    <title>Paula Portafolio | Projects</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/hlm7pzw.css">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="page page--projects">
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+            <div class="container-fluid site-header__inner">
+                <a class="navbar-brand brand-lockup" href="index.html" aria-label="Paula Portafolio, ir a Home">
+                    <img class="brand-lockup__logo" src="assets/svg/logo.svg" alt="Paula Portafolio">
+                </a>
+                <button class="navbar-toggler site-nav__toggle" type="button" data-bs-toggle="collapse" data-bs-target="#siteNavigation" aria-controls="siteNavigation" aria-expanded="false" aria-label="Abrir o cerrar navegación">
+                    <span class="site-nav__toggle-label">Menú</span>
+                    <span class="site-nav__toggle-icon" aria-hidden="true"></span>
+                </button>
+                <div class="collapse navbar-collapse site-nav" id="siteNavigation">
+                    <ul class="navbar-nav site-nav__list">
+                        <li class="nav-item"><a class="nav-link site-nav__link" href="paula.html"><span class="site-nav__bracket" aria-hidden="true">[</span>Paula<span class="site-nav__bracket" aria-hidden="true">]</span></a></li>
+                        <li class="nav-item"><a class="nav-link site-nav__link is-active" href="projects.html" aria-current="page"><span class="site-nav__bracket" aria-hidden="true">[</span>Projects<span class="site-nav__bracket" aria-hidden="true">]</span></a></li>
+                        <li class="nav-item"><a class="nav-link site-nav__link" href="picks.html"><span class="site-nav__bracket" aria-hidden="true">[</span>Picks<span class="site-nav__bracket" aria-hidden="true">]</span></a></li>
+                        <li class="nav-item"><a class="nav-link site-nav__link" href="playlists.html"><span class="site-nav__bracket" aria-hidden="true">[</span>Playlists<span class="site-nav__bracket" aria-hidden="true">]</span></a></li>
+                        <li class="nav-item"><a class="nav-link site-nav__link" href="ping.html"><span class="site-nav__bracket" aria-hidden="true">[</span>Ping<span class="site-nav__bracket" aria-hidden="true">]</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="site-main projects-main" id="contenido-principal">
+        <h1 class="visually-hidden">Projects</h1>
+        <section class="projects-filter-panel" aria-label="Filtros de proyectos">
+            <div class="projects-filter-panel__heading">
+                <p>FILTER BY CATEGORY</p>
+                <p class="projects-filter-panel__count" data-project-count aria-live="polite">04 PROJECTS</p>
+            </div>
+            <div class="projects-filters" data-project-filters role="group" aria-label="Filtrar proyectos por categoría">
+                <button class="projects-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+                <!-- Los filtros de categoría se generan desde las etiquetas asignadas a los proyectos. -->
+            </div>
+        </section>
+        <section class="projects-grid" aria-label="Listado de proyectos">
+            <!-- Para añadir un proyecto, duplica una tarjeta y añade su ID al archivo js/project-categories.js. -->
+            <article class="project-card" data-project-id="project-01">
+                <a class="project-card__link" href="projects/project-01.html" aria-label="Ver proyecto: Título del Proyecto 1">
+                    <figure class="project-card__media">
+                        <img src="assets/images/project-01/cover.webp" alt="Portada del Proyecto 1" width="1600" height="1000">
+                        <span class="project-card__overlay" aria-hidden="true">
+                            <span class="project-card__circle">Ver proyecto <span>↗</span></span>
+                        </span>
+                    </figure>
+                    <div class="project-card__meta">
+                        <h2>Sunday Table</h2>
+                        <time>2026</time>
+                        <div class="project-card__categories" aria-label="Categorías" data-project-category-list></div>
+                        <p>Desarrollo de identidad visual y aplicaciones gráficas para una marca de repostería artesanal, combinando una estética vintage, cálida y romántica.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="project-card" data-project-id="project-02">
+                <a class="project-card__link" href="projects/project-02.html" aria-label="Ver proyecto: Título del Proyecto 2">
+                    <figure class="project-card__media">
+                        <img src="assets/images/project-02/cover.webp" alt="Portada del Proyecto 2" width="1600" height="1000" loading="lazy">
+                        <span class="project-card__overlay" aria-hidden="true">
+                            <span class="project-card__circle">Ver proyecto <span>↗</span></span>
+                        </span>
+                    </figure>
+                    <div class="project-card__meta">
+                        <h2>Samborondón Jiu Jitsu Open</h2>
+                        <time>2025</time>
+                        <div class="project-card__categories" aria-label="Categorías" data-project-category-list></div>
+                        <p>Desarrollo de identidad visual y aplicaciones gráficas para un torneo de jiu-jitsu, abarcando desde la comunicación del evento hasta el merchandising y la experiencia de premiación.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="project-card" data-project-id="project-03">
+                <a class="project-card__link" href="projects/project-03.html" aria-label="Ver proyecto: Título del Proyecto 3">
+                    <figure class="project-card__media">
+                        <img src="assets/images/project-03/cover.webp" alt="Portada del Proyecto 3" width="1600" height="1000" loading="lazy">
+                        <span class="project-card__overlay" aria-hidden="true">
+                            <span class="project-card__circle">Ver proyecto <span>↗</span></span>
+                        </span>
+                    </figure>
+                    <div class="project-card__meta">
+                        <h2>Casadeli</h2>
+                        <time>2026</time>
+                        <div class="project-card__categories" aria-label="Categorías" data-project-category-list></div>
+                        <p>Desarrollo de piezas gráficas y aplicaciones de marca para Casadeli, abarcando diseño de packaging, etiquetas, menús, material publicitario y comunicación visual en puntos de venta.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="project-card" data-project-id="project-04">
+                <a class="project-card__link" href="projects/project-04.html" aria-label="Ver proyecto: Título del Proyecto 4">
+                    <figure class="project-card__media">
+                        <img src="assets/images/project-04/cover.webp" alt="Portada del Proyecto 4" width="1600" height="1000" loading="lazy">
+                        <span class="project-card__overlay" aria-hidden="true">
+                            <span class="project-card__circle">Ver proyecto <span>↗</span></span>
+                        </span>
+                    </figure>
+                    <div class="project-card__meta">
+                        <h2>Mas</h2>
+                        <time>2026</time>
+                        <div class="project-card__categories" aria-label="Categorías" data-project-category-list></div>
+                        <p>Desarrollo de identidad visual y sistema gráfico para MÁS.ARQ, un estudio de arquitectura, construcción y diseño interior, incluyendo el manual de marca y sus aplicaciones corporativas.</p>
+                    </div>
+                </a>
+            </article>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/project-categories.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
